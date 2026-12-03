@@ -1,12 +1,12 @@
 {
-    "name": "wcs-theme/shop-showcase",
+    "name": "wcs-theme/products-showcase",
     "version": "0.1.0",
-    "title": "Przedstawienie sklepu",
+    "title": "Przestawienie produktów",
     "category": "wcs-theme",
     "icon": "smiley",
-    "description": "A starter block for the WCS theme.",
+    "description": "",
     "keywords": [
-        "shop-showcase",
+        "products-showcase",
         "block"
     ],
     "acf": {

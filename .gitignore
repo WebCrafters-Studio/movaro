@@ -54,3 +54,5 @@ import/
 
 # ACF JSON (optional - comment out if you want to track ACF fields)
 #wp/wp-content/themes/*/acf-json/*.json
+
+github/
