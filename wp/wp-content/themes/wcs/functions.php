@@ -19,7 +19,7 @@ require_once get_theme_file_path( 'inc/cpt.php' );
 require_once get_theme_file_path( 'inc/menus.php' );
 // require_once get_theme_file_path( 'inc/text.php' );
 require_once get_theme_file_path( 'inc/pagination.php' );
-// require_once get_theme_file_path( 'inc/woocommerce.php' );
+require_once get_theme_file_path( 'inc/woocommerce.php' );
 require_once get_theme_file_path( 'inc/custom-enqueue.php' );
 require_once get_theme_file_path('inc/forms.php');
 
@@ -65,3 +65,5 @@ if(!function_exists('dump')){
 	}
 
 }
+
+add_filter( 'woocommerce_enqueue_styles', '__return_empty_array' );
