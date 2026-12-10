@@ -141,6 +141,7 @@ function load_more_shop_callback()
 }
 
 add_action('wp_ajax_load_more_shop', 'load_more_shop_callback');
+add_action('wp_ajax_nopriv_load_shop', 'load_more_shop_callback');
 add_action('wp_enqueue_scripts', function () {
     wp_localize_script('wcs-script-index', 'shop_ajax', [
         'ajax_url' => admin_url('admin-ajax.php'),

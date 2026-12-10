@@ -4,8 +4,8 @@ add_filter(
     'wpcf7_form_elements',
     function ($content) {
         return preg_replace(
-            '/<label(\s+[^>]*)/i',
-            '<label$1 class="b-contact__form-checkbox">',
+            '/(<label)(?=\s|>)/i',
+            '$1 class="b-contact__form-checkbox"',
             $content
         );
     }
