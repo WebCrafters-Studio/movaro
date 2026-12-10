@@ -27,7 +27,10 @@ foreach ($wc_products as $product) {
 	$regular_price = (float) $product->get_regular_price();
 	$sale_price    = (float) $product->get_sale_price();
 
-	[$min_height, $max_height] = array_map('intval', explode('-', $product->get_height(), 2));
+	$heights = array_map('intval', explode('-', $product->get_height()));
+
+	$min_height = $heights[0] ?? 0;
+	$max_height = $heights[1] ?? $min_height;
 
 	$products[] = [
 		'title' => $product->get_name(),
