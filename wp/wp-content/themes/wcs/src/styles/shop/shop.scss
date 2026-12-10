@@ -1,0 +1,97 @@
+@use "../../styles/mixins.scss";
+
+.p-shop {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    padding-top: 30px;
+
+    &__sidebar {
+        padding: 5px;
+        height: min-content;
+        background-color: rgb(177, 177, 255);
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__filters {
+        padding: 5px;
+    }
+
+    &__products {
+        padding: 5px;
+        display: grid;
+
+        ul.products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            grid-template-rows: auto;
+            list-style: none;
+        }
+
+        li.product {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            width: auto !important;
+            margin: 0 !important;
+            overflow: hidden;
+        }
+
+        li.product .woocommerce-LoopProduct-link {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+
+        li.product .woocommerce-LoopProduct-link .onsale {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 4px 8px;
+            border-radius: 10px;
+            background-color: var(--color-primary-accent);
+        }
+
+        li.product .woocommerce-LoopProduct-link img {
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        li.product .woocommerce-LoopProduct-link h2 {
+            margin-top: 10px;
+            font-size: 20px;
+            line-height: 1.5;
+        }
+
+        li.product .woocommerce-LoopProduct-link .title {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        li.product .woocommerce-LoopProduct-link .price {
+            display: flex;
+            flex-direction: row;
+            justify-content: end;
+            gap: 20px;
+        }
+
+        li.product .add_to_cart_button {
+            margin-top: 20px;
+            margin-left: auto;
+        }
+
+    }
+
+
+}
