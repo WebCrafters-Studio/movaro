@@ -1,0 +1,67 @@
+@use "../../styles/mixins.scss";
+
+.p-product {
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+
+    &__header {
+        padding: 20px 0;
+    }
+
+    &__heading {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: auto;
+        column-gap: 20px;
+    }
+
+    &__photos {
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+    &__thumbnail {
+        width: 100%;
+        height: 512px;
+        background-color: red;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    &__gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 100px;
+        gap: 20px;
+
+        &-item {
+            height: 100%;
+            width: 100%;
+            
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+        }
+    }
+
+    &__description {
+        margin-top: 50px;
+    }
+
+    &__reviews {
+        margin-top: 50px;
+    }
+
+    &__similar {
+        margin-top: 50px;
+    }
+}
