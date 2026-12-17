@@ -149,6 +149,6 @@ $products_page = array_slice($products, 0, $per_page);
 				</div>
 			<?php endforeach; ?>
 		</div>
-		<button class="b-products-showcase__load-more-button button--full">Pokaż więcej</button>
+		<a href="<?= wc_get_page_permalink('shop'); ?>" class="b-products-showcase__load-more-button button--full">Pokaż więcej</a>
 	<?php endif; ?>
 </section>

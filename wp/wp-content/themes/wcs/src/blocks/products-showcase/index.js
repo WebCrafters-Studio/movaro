@@ -11,63 +11,63 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!loadMoreButton || !content) return;
 
-    loadMoreButton.addEventListener('click', (e) => {
+    // loadMoreButton.addEventListener('click', (e) => {
 
-        e.preventDefault();
+    //     e.preventDefault();
 
-        const page = parseInt(content.getAttribute("data-page"));
-        const perPage = parseInt(content.getAttribute("data-per-page"));
-        const offset = parseInt(content.getAttribute("data-offset"));
+    //     const page = parseInt(content.getAttribute("data-page"));
+    //     const perPage = parseInt(content.getAttribute("data-per-page"));
+    //     const offset = parseInt(content.getAttribute("data-offset"));
 
-        console.log(page, perPage, offset);
+    //     console.log(page, perPage, offset);
 
-        if (isLoading) return;
-        isLoading = true;
+    //     if (isLoading) return;
+    //     isLoading = true;
 
-        if (!isDataRemaining) {
-            scrollToElementWithOffset(".b-shop__header");
-            return;
-        }
+    //     if (!isDataRemaining) {
+    //         scrollToElementWithOffset(".b-shop__header");
+    //         return;
+    //     }
 
-        loadMoreButton.textContent = "Ładowanie...";
+    //     loadMoreButton.textContent = "Ładowanie...";
 
-        alert(shop_ajax);
+    //     alert(shop_ajax);
 
-        const formData = new URLSearchParams();
+    //     const formData = new URLSearchParams();
 
-        formData.append('action', "load_more_shop");
-        formData.append('nonce', shop_ajax.nonce);
-        formData.append('offset', offset);
-        formData.append('per_page', perPage);
+    //     formData.append('action', "load_more_shop");
+    //     formData.append('nonce', shop_ajax.nonce);
+    //     formData.append('offset', offset);
+    //     formData.append('per_page', perPage);
 
-        fetch(shop_ajax.ajax_url, {
-            method: "POST",
-            headers: {
-                'Content-Type': 'application/x-www-form-urlencoded',
-            },
-            body: formData.toString(),
-        })
-            .then((response) => response.json())
-            .then((data) => {
+    //     fetch(shop_ajax.ajax_url, {
+    //         method: "POST",
+    //         headers: {
+    //             'Content-Type': 'application/x-www-form-urlencoded',
+    //         },
+    //         body: formData.toString(),
+    //     })
+    //         .then((response) => response.json())
+    //         .then((data) => {
 
-                if (data.html) {
-                    content.insertAdjacentHTML('beforeend', data.html);
-                    content.setAttribute("data-offset", offset + perPage);
-                    content.setAttribute("data-page", page + 1);
-                    loadMoreButton.textContent = "Zobacz więcej";
-                }
+    //             if (data.html) {
+    //                 content.insertAdjacentHTML('beforeend', data.html);
+    //                 content.setAttribute("data-offset", offset + perPage);
+    //                 content.setAttribute("data-page", page + 1);
+    //                 loadMoreButton.textContent = "Zobacz więcej";
+    //             }
 
-                if (!data.remaining) {
-                    isDataRemaining = false;
-                    loadMoreButton.textContent = "Wróc do góry";
-                }
+    //             if (!data.remaining) {
+    //                 isDataRemaining = false;
+    //                 loadMoreButton.textContent = "Wróc do góry";
+    //             }
 
-                isLoading = false;
-            })
-            .catch((error) => {
-                console.error(error);
-                loadMoreButton.textContent = "Wystąpił błąd";
-                isLoading = false;
-            });
-    });
+    //             isLoading = false;
+    //         })
+    //         .catch((error) => {
+    //             console.error(error);
+    //             loadMoreButton.textContent = "Wystąpił błąd";
+    //             isLoading = false;
+    //         });
+    // });
 });
