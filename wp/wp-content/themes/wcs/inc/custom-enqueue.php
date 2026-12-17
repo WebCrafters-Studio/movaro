@@ -38,7 +38,7 @@ function wcs_enqueue_custom_style($dir_name, $filename)
 	$build_uri = get_template_directory_uri() . '/build/styles/' . $dir_name . '/';
 
 	// $handle = 'wcs-style-' . $filename . '-rtl';
-	
+
 	$deps = array();
 	$ver = '1.0.0';
 
@@ -56,7 +56,7 @@ function wcs_enqueue_custom_style($dir_name, $filename)
 	// 	$ver,
 	// 	'all'
 	// );
-	
+
 	$handle = 'wcs-style-' . $filename;
 	$asset_path = $build_dir . $filename . '.asset.php';
 	if (file_exists($asset_path)) {

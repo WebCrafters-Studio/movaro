@@ -8,7 +8,6 @@
     &__sidebar {
         padding: 5px;
         height: min-content;
-        background-color: rgb(177, 177, 255);
     }
 
     &__content {
@@ -89,6 +88,10 @@
         li.product .add_to_cart_button {
             margin-top: 20px;
             margin-left: auto;
+        }
+
+        li.product .added_to_cart.wc-forward {
+            margin: 0 auto;
         }
 
     }
