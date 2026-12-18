@@ -17,6 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
+wcs_enqueue_custom_style("shop", "single-product");
 global $product;
 
 // Check if the product is a valid WooCommerce product and ensure its visibility before proceeding.

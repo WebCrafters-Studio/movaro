@@ -3,7 +3,24 @@
 .p-product {
     padding-top: 50px !important;
 
-    .woocommerce-tabs .tabs  {
+    .product {
+        position: relative;
+    }
+
+    .product .onsale {
+        position: absolute;
+        top: 0;
+        left: 0;
+        border-radius: 0 !important;
+    }
+
+    .woocommerce-product-gallery__image,
+    .woocommerce-product-gallery__image a,
+    .woocommerce-product-gallery__image img {
+        border-radius: 0;
+    }
+
+    .woocommerce-tabs .tabs {
         display: flex;
         justify-content: center;
     }

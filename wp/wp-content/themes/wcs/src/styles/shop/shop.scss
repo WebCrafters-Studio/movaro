@@ -20,82 +20,82 @@
         }
     }
 
-    li.product {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        width: auto !important;
-        margin: 0 !important;
-        overflow: hidden;
-    }
+    // li.product {
+    //     position: relative;
+    //     display: flex;
+    //     flex-direction: column;
+    //     width: auto !important;
+    //     margin: 0 !important;
+    //     overflow: hidden;
+    // }
 
-    li.product .woocommerce-LoopProduct-link {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        text-decoration: none;
-    }
+    // li.product .woocommerce-LoopProduct-link {
+    //     position: relative;
+    //     display: flex;
+    //     flex-direction: column;
+    //     text-decoration: none;
+    // }
 
-    li.product .woocommerce-LoopProduct-link .onsale {
-        position: absolute;
-        top: 0;
-        right: 0;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        padding: 4px 16px;
-        border-radius: 0;
-        border-bottom-left-radius: 10px;
-        margin: 0 !important;
-        background-color: var(--color-primary-accent);
-    }
+    // li.product .woocommerce-LoopProduct-link .onsale {
+    //     position: absolute;
+    //     top: 0;
+    //     right: 0;
+    //     display: flex;
+    //     justify-content: center;
+    //     align-items: center;
+    //     padding: 4px 16px;
+    //     border-radius: 0;
+    //     border-bottom-left-radius: 10px;
+    //     margin: 0 !important;
+    //     background-color: var(--color-primary-accent);
+    // }
 
-    li.product .woocommerce-LoopProduct-link img {
-        width: 100%;
-        object-fit: cover;
-        border-radius: 0;
-    }
+    // li.product .woocommerce-LoopProduct-link img {
+    //     width: 100%;
+    //     object-fit: cover;
+    //     border-radius: 0;
+    // }
 
-    li.product .woocommerce-LoopProduct-link h2 {
-        margin-top: 10px;
-        font-size: 20px;
-        line-height: 1.5;
-    }
+    // li.product .woocommerce-LoopProduct-link h2 {
+    //     margin-top: 10px;
+    //     font-size: 20px;
+    //     line-height: 1.5;
+    // }
 
-    li.product .woocommerce-LoopProduct-link .star-rating {
-        height: 20px;
-    }
+    // li.product .woocommerce-LoopProduct-link .star-rating {
+    //     height: 20px;
+    // }
 
-    li.product .woocommerce-LoopProduct-link .title {
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
+    // li.product .woocommerce-LoopProduct-link .title {
+    //     display: flex;
+    //     flex-direction: row;
+    //     justify-content: space-between;
+    //     align-items: center;
+    // }
 
-    li.product .woocommerce-LoopProduct-link .price {
-        display: flex;
-        flex-direction: row;
-        justify-content: end;
-        gap: 20px;
-        margin-top: auto !important;
-        font-size: 15px !important;
+    // li.product .woocommerce-LoopProduct-link .price {
+    //     display: flex;
+    //     flex-direction: row;
+    //     justify-content: end;
+    //     gap: 20px;
+    //     margin-top: auto !important;
+    //     font-size: 15px !important;
 
-        del bdi {
+    //     del bdi {
 
-            color: var(--color-primary-accent);
-        }
+    //         color: var(--color-primary-accent);
+    //     }
 
-        ins {
-            color: var(--color-secondary);
-        }
-    }
+    //     ins {
+    //         color: var(--color-secondary);
+    //     }
+    // }
 
-    li.product .add_to_cart_button {
-        height: auto;
-        margin-left: auto;
-        margin-top: auto !important;
-        background-color: var(--color-primary-accent);
-    }
+    // li.product .add_to_cart_button {
+    //     height: auto;
+    //     margin-left: auto;
+    //     margin-top: auto !important;
+    //     background-color: var(--color-primary-accent);
+    // }
 
 }
