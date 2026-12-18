@@ -16,6 +16,7 @@
  */
 
 defined( 'ABSPATH' ) || exit;
+wcs_enqueue_custom_style("shop", "cart");
 
 do_action( 'woocommerce_before_cart' ); ?>
 
